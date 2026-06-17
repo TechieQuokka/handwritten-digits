@@ -1,0 +1,3 @@
+mnist_nn
+mnist_data/
+*.o
